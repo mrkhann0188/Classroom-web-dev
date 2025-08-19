@@ -1,0 +1,156 @@
+{
+    font-family: 'Courier New';
+}
+h3{
+    color: purple;
+}
+
+#signup,h1,h3{
+    color: #b92b27;
+}
+#signup{
+    color: white;
+}
+
+#signup{
+    background-color: #b92b27;
+}
+.a{
+    background-color: green;
+    color: aliceblue;
+}
+/* descendant selector  */
+.aaaa a{
+    background-color: lightgreen;
+    color: purple;
+}
+.ppp a{
+    background-color: #b92b27;
+    color: aqua;
+}
+nav ul li a{
+    color: darkmagenta;
+}
+nav ul li a{
+    color: blue;
+}
+p +h3{
+    text-decoration: underline;
+}
+.a + button{
+    background-color: cornflowerblue;
+}
+div>input{
+    background-color: darksalmon;
+}
+input::placeholder {
+    color: beige;  
+    font-style: italic;  
+    opacity: 1;  
+  }
+input[type= "text"]{
+    color: aqua;
+}
+input[type="password"]{
+    color: blue;
+}
+#myid p{
+    color: red;
+}
+button:hover{
+    background-color: lightsalmon;
+    color: crimson;
+}
+h3:hover{
+    text-decoration: line-through;
+}
+button:active{
+    background-color: black;
+    color: aqua;
+}
+p:hover{
+    font-weight: bold;
+    color: green;
+}
+input[type ="radio"]:checked + label{
+    color: red;
+    font-weight: bold;
+}
+div:nth-of-type(2){
+    background-color: lightsalmon;
+}
+h3::first-letter{
+    color: aqua;
+}
+p::first-line {
+    color: purple;
+}
+p::selection{
+    background-color: yellow;
+}
+
+h1{ 
+    color: pink;
+}
+#greet{
+    color: aquamarine;
+}
+.myclass{
+    color: brown;
+}
+
+div.divpara .para{
+    background-color: lightblue;
+}
+.divpara p.para{
+    background-color: lightgreen;
+}
+.divpara .para  {
+    background-color: black;
+}
+div{
+    background-color: yellow;
+}
+form{
+    background-color: blue;
+}
+input{
+    background-color: inherit;
+}
+button{
+    background-color: aqua;
+}
+button:hover{
+    background-color: red;
+}
+#main{
+    color: blue;
+}
+*{
+    text-align: center;
+}
+h1 ,h3,h5 {
+    font-family: Georgia;
+}
+* +p{
+    color: white;
+    background-color: cornflowerblue;
+}
+* + div{
+    color: azure;
+    background-color: lightblue;
+}
+button:hover{
+    color: blue;
+    background-color: yellow;
+}
+p:nth-of-type(2n-1){
+    color: yellow;
+}
+h1::first-letter{
+    color: red;
+}
+#yes:checked + label{
+        color: darkgreen;
+        font-weight: bold;
+}
